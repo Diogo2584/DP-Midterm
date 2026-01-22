@@ -1,0 +1,34 @@
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.tea{
+    height:200px;
+    width:300px;
+}
+
+.imgContainer1{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+}
+.imgContainer2{
+    display:flex;
+    flex-direction:row;
+    margin-top:20px;
+    justify-content:center;
+    gap:20px;
+}
+
+@media screen and (max-width: 799px) {
+    .imgContainer1, .imgContainer2{
+        flex-direction:column;
+        align-items:center;
+    }
+    .tea{
+        width:150px;
+        height:100px;
+    }
+}

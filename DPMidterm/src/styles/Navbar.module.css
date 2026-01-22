@@ -1,0 +1,22 @@
+.navbar{
+    background-color:black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid seashell;
+    
+}
+.ul{
+    list-style-type:none;
+    text-decoration:underline;
+    display:flex;
+    gap: 20px;
+    padding:10px;
+    font-size:22px; 
+}
+
+
+.logo{
+    height:50px;
+    padding:10px;
+}

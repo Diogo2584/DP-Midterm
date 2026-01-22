@@ -1,0 +1,47 @@
+.container{
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    gap: 40px;
+    background-image: url("../assets/img-locations-background.jpg");
+    background-repeat: no-repeat;
+    background-position: center; 
+    height:500px;
+}
+.title{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.locationAlign{
+    display:flex;
+    flex-direction:row;
+    justify-content: center;
+    gap: 40px;
+}
+.locationCard{
+    background-color:black;
+    width:300px;
+}
+
+@media screen and (max-width: 799px) {
+    .container{
+        height:800px;
+        background-size: 300px, 400px;
+    }
+    .locationAlign{
+        flex-direction:column;
+        align-items:center;
+    }
+    .locationCard{
+        width:200px;
+        background-color:none;
+    }
+}
+@media screen and (max-width: 399px){
+    .container{
+        height:900px;
+        background-size: 200px, 300px;
+    }
+}
