@@ -4,6 +4,9 @@
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid seashell;
+    width:100%;
+    box-sizing: border-box;
+    padding: 10px;
     
 }
 .ul{
@@ -19,4 +22,19 @@
 .logo{
     height:50px;
     padding:10px;
+}
+
+
+@media screen and (max-width: 799px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .ul {
+        flex-direction: column;
+        gap: 10px;
+        padding: 0;
+        font-size: 16px;
+    }
 }
